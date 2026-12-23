@@ -799,6 +799,22 @@
             "price": 2.56,
             "image_url": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?auto=format&fit=crop&w=600&q=80",
             "seller_id": 1
+        },
+           {
+            "id": 3,
+            "name": "suxariki",
+            "description": "dried bread",
+            "price": 20.99,
+            "image_url": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSpGgZ9cRIY7s9FqVzBpWRn3-Cm1awpizDz6l558oGFKaiuxtMr3e8QoAuYy16TFuiuqJvV1AdaM2oKLAPFxd2SAz9SDq8ednE8YDeTVOJ2hJN7hA9hpRNhbMOxiTE9vJHBXqhmCw&usqp=CAc",
+            "seller_id": 1
+        },
+          {
+            "id": 4,
+            "name": "tea",
+            "description": "a dried leaf",
+            "price": 49.99,
+            "image_url": "https://content2.rozetka.com.ua/goods/images/big/678975731.jpg",
+            "seller_id": 1
         }
     ]
 }

@@ -801,7 +801,7 @@
             "seller_id": 1
         },
            {
-            "id": 3,
+            "id": 99,
             "name": "suxariki",
             "description": "dried bread",
             "price": 20.99,
@@ -809,7 +809,7 @@
             "seller_id": 1
         },
           {
-            "id": 4,
+            "id": 100,
             "name": "tea",
             "description": "a dried leaf",
             "price": 49.99,
